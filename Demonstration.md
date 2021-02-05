@@ -5,28 +5,28 @@ This demo will consist of screenshots captured from the [commit history](https:/
 Note that an annotated history of the commands used for this project is available in the [commands.log](https://github.com/solter/gitFeatureBranchWorkflowDemo/blob/main/commands.log) file.
 
 ## Step 0: Initial State
-TODO: image
+![Repo Initial Branches](https://github.com/solter/gitFeatureBranchWorkflowDemo/wiki/img/00_InitialBranchingStructure.png)
 
 ## Step 1: Feature 2 updates merged into integration
-TODO: image
+![Step 1](https://github.com/solter/gitFeatureBranchWorkflowDemo/wiki/img/01_feature2IntoIntegration.png)
 
 ## Step 2: Deletion of feature 2 branch
-TODO: image
+![Step 2](https://github.com/solter/gitFeatureBranchWorkflowDemo/wiki/img/02_feature2_deleted.png)
 
 ## Step 3: Initial commits to feature 1
-TODO: image
+![Step 3](https://github.com/solter/gitFeatureBranchWorkflowDemo/wiki/img/03_feature1_initial.png)
 
 ## Step 4: Rebase of feature 1 onto integration
-TODO: image
+![Step 4](https://github.com/solter/gitFeatureBranchWorkflowDemo/wiki/img/04_feature1_rebase.png)
 
 ## Step 5: Merging integration into hotfix and main
-TODO: image
+![Step 5](https://github.com/solter/gitFeatureBranchWorkflowDemo/wiki/img/05_main_int_hotfix_sync.png)
 
 ## Step 6: Final updates for feature 1 and merging
-TODO: image
+![Step 6](https://github.com/solter/gitFeatureBranchWorkflowDemo/wiki/img/06_final_feature1_merge.png)
 
 ## Step 7: Deletion of feature 1 branch
-TODO: image
+![Step 7](https://github.com/solter/gitFeatureBranchWorkflowDemo/wiki/img/07_feature1_delete.png)
 
 ## Step 8: Making hotfix update and merging into integration and main
-TODO: image
+![Step 8](https://github.com/solter/gitFeatureBranchWorkflowDemo/wiki/img/08_hotfix_updates.png)
